@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCP Ibadan Community Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="hero-content">
+                <div class="logo">
+                    <i class="fas fa-cloud"></i>
+                    <h1>HCP Ibadan</h1>
+                </div>
+                <p class="tagline">HashiCorp User Group Ibadan Community Hub</p>
+                <div class="deployment-info">
+                    <span class="badge">
+                        <i class="fas fa-rocket"></i>
+                        Deployed via Terraform
+                    </span>
+                    <span class="badge">
+                        <i class="fas fa-calendar"></i>
+                        <span id="deployment-date"></span>
+                    </span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="features">
+                <h2>What We Do</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Community Building</h3>
+                        <p>Connect with fellow DevOps enthusiasts in Ibadan and beyond</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Knowledge Sharing</h3>
+                        <p>Learn about HashiCorp tools and best practices</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Hands-on Workshops</h3>
+                        <p>Get practical experience with Terraform, Vault, and more</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-network-wired"></i>
+                        <h3>Networking</h3>
+                        <p>Build professional relationships in the tech community</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tools">
+                <h2>HashiCorp Tools We Explore</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <i class="fas fa-cube"></i>
+                        <h3>Terraform</h3>
+                        <p>Infrastructure as Code</p>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Vault</h3>
+                        <p>Secrets Management</p>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-box"></i>
+                        <h3>Packer</h3>
+                        <p>Image Building</p>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-route"></i>
+                        <h3>Consul</h3>
+                        <p>Service Mesh</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta">
+                <h2>Join Our Community</h2>
+                <p>Ready to dive into the world of HashiCorp tools? Join our community and start your journey!</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="joinCommunity()">
+                        <i class="fas fa-plus"></i>
+                        Join Community
+                    </button>
+                    <button class="btn btn-secondary" onclick="learnMore()">
+                        <i class="fas fa-info-circle"></i>
+                        Learn More
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HCP Ibadan</h4>
+                    <p>Building the future of DevOps in Ibadan, Nigeria</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-slack"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Built With</h4>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Terraform</span>
+                        <span class="tech-badge">Netlify</span>
+                        <span class="tech-badge">HCP</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HCP Ibadan Community. Built with ❤️ using Infrastructure as Code.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
